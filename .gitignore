@@ -1,0 +1,17 @@
+# Advent of Code asks that puzzle inputs not be published
+input*.txt
+
+# Editors
+.idea/
+.vscode/
+
+# Python / Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Kotlin / Gradle
+*.class
+*.jar
+.gradle/
+build/
